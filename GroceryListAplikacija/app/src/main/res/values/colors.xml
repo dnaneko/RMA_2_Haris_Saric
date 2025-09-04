@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Grocery App Color Palette -->
+    
+    <!-- Primary Colors - Fresh Green Theme -->
+    <color name="primary">#2E7D32</color>          <!-- Deep Green -->
+    <color name="primary_dark">#1B5E20</color>     <!-- Darker Green -->
+    <color name="primary_light">#81C784</color>    <!-- Light Green -->
+    
+    <!-- Secondary Colors - Trust Blue -->
+    <color name="secondary">#1976D2</color>        <!-- Trust Blue -->
+    <color name="secondary_dark">#0D47A1</color>   <!-- Dark Blue -->
+    <color name="secondary_light">#64B5F6</color>  <!-- Light Blue -->
+    
+    <!-- Accent Colors - Energy & Action -->
+    <color name="accent">#FF9800</color>           <!-- Energetic Orange -->
+    <color name="accent_light">#FFB74D</color>     <!-- Light Orange -->
+    <color name="accent_dark">#F57C00</color>      <!-- Dark Orange -->
+    
+    <!-- Success Colors - Fresh & Natural -->
+    <color name="success">#4CAF50</color>          <!-- Success Green -->
+    <color name="success_light">#81C784</color>    <!-- Light Success -->
+    <color name="success_dark">#388E3C</color>     <!-- Dark Success -->
+    
+    <!-- Warning Colors - Attention -->
+    <color name="warning">#FFC107</color>          <!-- Warning Yellow -->
+    <color name="warning_light">#FFD54F</color>    <!-- Light Warning -->
+    <color name="warning_dark">#F57F17</color>     <!-- Dark Warning -->
+    
+    <!-- Error Colors - Caution -->
+    <color name="error">#F44336</color>            <!-- Error Red -->
+    <color name="error_light">#E57373</color>      <!-- Light Error -->
+    <color name="error_dark">#D32F2F</color>       <!-- Dark Error -->
+    
+    <!-- Neutral Colors - Clean & Fresh -->
+    <color name="white">#FFFFFF</color>            <!-- Pure White -->
+    <color name="light_gray">#F5F5F5</color>      <!-- Light Gray -->
+    <color name="gray">#9E9E9E</color>             <!-- Medium Gray -->
+    <color name="dark_gray">#424242</color>        <!-- Dark Gray -->
+    <color name="black">#212121</color>            <!-- Near Black -->
+    
+    <!-- Surface Colors - Clean Backgrounds -->
+    <color name="surface">#FFFFFF</color>          <!-- Surface White -->
+    <color name="surface_variant">#F8F9FA</color>  <!-- Surface Variant -->
+    <color name="background">#FAFAFA</color>       <!-- Background -->
+    
+    <!-- Text Colors -->
+    <color name="text_primary">#212121</color>     <!-- Primary Text -->
+    <color name="text_secondary">#757575</color>   <!-- Secondary Text -->
+    <color name="text_tertiary">#9E9E9E</color>    <!-- Tertiary Text -->
+    
+    <!-- Category Colors for Grocery Items -->
+    <color name="category_dairy">#E3F2FD</color>   <!-- Dairy Blue -->
+    <color name="category_fruits">#E8F5E8</color>  <!-- Fruits Green -->
+    <color name="category_vegetables">#F1F8E9</color> <!-- Vegetables Light Green -->
+    <color name="category_meat">#FFEBEE</color>    <!-- Meat Light Red -->
+    <color name="category_bakery">#FFF3E0</color>  <!-- Bakery Light Orange -->
+    <color name="category_pantry">#F3E5F5</color>  <!-- Pantry Light Purple -->
+</resources>

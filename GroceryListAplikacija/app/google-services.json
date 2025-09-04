@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "743157158945",
+    "project_id": "grocerylist-c3cf0",
+    "storage_bucket": "grocerylist-c3cf0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:743157158945:android:5494bbc0af9869a293bf60",
+        "android_client_info": {
+          "package_name": "com.rma1.harissaric.grocerylist"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCJih_4TnFUZUanAdXpE-Gj13_vOCBAbVY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
